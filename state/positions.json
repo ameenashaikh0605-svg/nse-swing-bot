@@ -405,7 +405,7 @@
     "target": 10769.81,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-11-30T11:05:00+05:30",
+    "last_checked": "2026-11-30T13:05:00+05:30",
     "fill": 9949.5,
     "opened": "2026-11-13T09:15:00+05:30"
   },
@@ -633,7 +633,7 @@
     "target": 395.08,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-11-30T11:05:00+05:30",
+    "last_checked": "2026-11-30T13:05:00+05:30",
     "fill": 361.76,
     "opened": "2026-11-26T09:15:00+05:30"
   },
@@ -681,7 +681,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-11-30T11:05:00+05:30",
+    "last_checked": "2026-11-30T13:05:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -697,7 +697,7 @@
     "target": 1918.5,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-11-30T11:05:00+05:30",
+    "last_checked": "2026-11-30T13:05:00+05:30",
     "fill": 1759.86,
     "opened": "2026-11-26T11:50:00+05:30"
   },
@@ -711,9 +711,11 @@
     "stop": 256.05,
     "initial_stop": 256.05,
     "target": 299.31,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-11-30T11:05:00+05:30"
+    "last_checked": "2026-11-30T13:05:00+05:30",
+    "fill": 270.47,
+    "opened": "2026-11-30T11:55:00+05:30"
   },
   {
     "id": "PTCIL-2026-11-30T1105",
@@ -727,7 +729,7 @@
     "target": 28488.79,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-11-30T11:05:00+05:30"
+    "last_checked": "2026-11-30T13:05:00+05:30"
   },
   {
     "id": "BEML-2026-11-30T1105",
@@ -741,7 +743,7 @@
     "target": 2744.96,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-11-30T11:05:00+05:30"
+    "last_checked": "2026-11-30T13:05:00+05:30"
   },
   {
     "id": "IGIL-2026-11-30T1105",
@@ -769,6 +771,6 @@
     "target": 23610.52,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-11-30T11:05:00+05:30"
+    "last_checked": "2026-11-30T13:05:00+05:30"
   }
 ]
