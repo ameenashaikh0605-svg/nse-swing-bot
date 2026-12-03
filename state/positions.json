@@ -815,5 +815,19 @@
     "last_checked": "2026-12-02T15:31:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
+  },
+  {
+    "id": "ACUTAAS-2026-12-03T1105",
+    "symbol": "ACUTAAS",
+    "setup": "Breakout",
+    "created": "2026-12-03",
+    "created_at": "2026-12-03T11:05:31+05:30",
+    "entry": 4237.03,
+    "stop": 4018.19,
+    "initial_stop": 4018.19,
+    "target": 4674.71,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
