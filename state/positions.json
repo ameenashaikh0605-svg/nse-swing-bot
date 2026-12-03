@@ -691,7 +691,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-03T13:05:00+05:30",
+    "last_checked": "2026-12-03T15:31:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -707,7 +707,7 @@
     "target": 1918.5,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-03T13:05:00+05:30",
+    "last_checked": "2026-12-03T15:31:00+05:30",
     "fill": 1759.86,
     "opened": "2026-11-26T11:50:00+05:30"
   },
@@ -744,7 +744,7 @@
     "target": 28488.79,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30",
+    "last_checked": "2026-12-03T15:31:00+05:30",
     "fill": 26335.0,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -776,7 +776,7 @@
     "target": 534.07,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30",
+    "last_checked": "2026-12-03T15:31:00+05:30",
     "fill": 473.07,
     "opened": "2026-12-01T09:15:00+05:30"
   },
@@ -792,7 +792,7 @@
     "target": 23610.52,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-03T13:05:00+05:30",
+    "last_checked": "2026-12-03T15:31:00+05:30",
     "fill": 21539.52,
     "opened": "2026-12-01T09:15:00+05:30"
   },
@@ -806,9 +806,11 @@
     "stop": 2324.16,
     "initial_stop": 2324.16,
     "target": 2754.06,
-    "status": "pending",
+    "status": "cancelled",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30"
+    "last_checked": "2026-12-03T15:31:00+05:30",
+    "closed": "2026-12-03",
+    "exit_reason": "entry not triggered"
   },
   {
     "id": "GESHIP-2026-12-01T1105",
@@ -822,7 +824,7 @@
     "target": 1768.1,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30",
+    "last_checked": "2026-12-03T15:31:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -838,7 +840,7 @@
     "target": 4674.71,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30"
+    "last_checked": "2026-12-03T15:31:00+05:30"
   },
   {
     "id": "COHANCE-2026-12-03T1305",
@@ -852,7 +854,7 @@
     "target": 595.9,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30"
+    "last_checked": "2026-12-03T15:31:00+05:30"
   },
   {
     "id": "URBANCO-2026-12-03T1305",
@@ -866,6 +868,6 @@
     "target": 228.29,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-03T13:05:00+05:30"
+    "last_checked": "2026-12-03T15:31:00+05:30"
   }
 ]
