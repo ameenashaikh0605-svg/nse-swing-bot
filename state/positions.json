@@ -890,5 +890,19 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-04T11:05:00+05:30"
+  },
+  {
+    "id": "BALRAMCHIN-2026-12-04T1304",
+    "symbol": "BALRAMCHIN",
+    "setup": "Breakout",
+    "created": "2026-12-04",
+    "created_at": "2026-12-04T13:04:52+05:30",
+    "entry": 735.73,
+    "stop": 694.57,
+    "initial_stop": 694.57,
+    "target": 818.05,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
