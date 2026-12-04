@@ -691,7 +691,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -749,7 +749,7 @@
     "target": 28488.79,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 26335.0,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -781,7 +781,7 @@
     "target": 534.07,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 473.07,
     "opened": "2026-12-01T09:15:00+05:30"
   },
@@ -797,7 +797,7 @@
     "target": 23610.52,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 21539.52,
     "opened": "2026-12-01T09:15:00+05:30"
   },
@@ -829,7 +829,7 @@
     "target": 1768.1,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -845,7 +845,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -861,7 +861,7 @@
     "target": 595.9,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30"
+    "last_checked": "2026-12-04T15:31:00+05:30"
   },
   {
     "id": "URBANCO-2026-12-03T1305",
@@ -875,7 +875,7 @@
     "target": 228.29,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30"
+    "last_checked": "2026-12-04T15:31:00+05:30"
   },
   {
     "id": "FLUOROCHEM-2026-12-04T1105",
@@ -889,7 +889,7 @@
     "target": 5660.5,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30",
+    "last_checked": "2026-12-04T15:31:00+05:30",
     "fill": 5150.04,
     "opened": "2026-12-04T12:35:00+05:30"
   },
@@ -905,6 +905,6 @@
     "target": 818.05,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-04T13:05:00+05:30"
+    "last_checked": "2026-12-04T15:31:00+05:30"
   }
 ]
