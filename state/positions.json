@@ -691,7 +691,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -749,7 +749,7 @@
     "target": 28488.79,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:00:00+05:30",
     "fill": 26335.0,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -781,7 +781,7 @@
     "target": 534.07,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 473.07,
     "opened": "2026-12-01T09:15:00+05:30"
   },
@@ -795,11 +795,16 @@
     "stop": 21539.52,
     "initial_stop": 20504.02,
     "target": 23610.52,
-    "status": "open",
+    "status": "closed",
     "breakeven": true,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 21539.52,
-    "opened": "2026-12-01T09:15:00+05:30"
+    "opened": "2026-12-01T09:15:00+05:30",
+    "closed": "2026-12-08T09:20:00+05:30",
+    "exit": 23610.52,
+    "exit_reason": "target",
+    "pnl_pct": 9.61,
+    "r_multiple": 2.0
   },
   {
     "id": "WOCKPHARMA-2026-12-01T1105",
@@ -829,7 +834,7 @@
     "target": 1768.1,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -845,7 +850,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -856,12 +861,12 @@
     "created": "2026-12-03",
     "created_at": "2026-12-03T13:05:17+05:30",
     "entry": 534.88,
-    "stop": 504.37,
+    "stop": 534.88,
     "initial_stop": 504.37,
     "target": 595.9,
     "status": "open",
-    "breakeven": false,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "breakeven": true,
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 534.88,
     "opened": "2026-12-07T09:45:00+05:30"
   },
@@ -891,11 +896,16 @@
     "stop": 5150.04,
     "initial_stop": 4894.81,
     "target": 5660.5,
-    "status": "open",
+    "status": "closed",
     "breakeven": true,
-    "last_checked": "2026-12-07T15:31:00+05:30",
+    "last_checked": "2026-12-08T11:05:00+05:30",
     "fill": 5150.04,
-    "opened": "2026-12-04T12:35:00+05:30"
+    "opened": "2026-12-04T12:35:00+05:30",
+    "closed": "2026-12-08T09:30:00+05:30",
+    "exit": 5660.5,
+    "exit_reason": "target",
+    "pnl_pct": 9.91,
+    "r_multiple": 2.0
   },
   {
     "id": "BALRAMCHIN-2026-12-04T1304",
@@ -909,7 +919,7 @@
     "target": 818.05,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-07T15:31:00+05:30"
+    "last_checked": "2026-12-08T11:05:00+05:30"
   },
   {
     "id": "JYOTICNC-2026-12-08T1105",
@@ -923,6 +933,6 @@
     "target": 1364.54,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-08T11:05:00+05:30"
   }
 ]
