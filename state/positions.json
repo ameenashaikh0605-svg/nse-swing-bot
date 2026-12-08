@@ -691,7 +691,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T13:05:00+05:30",
+    "last_checked": "2026-12-08T15:31:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -749,7 +749,7 @@
     "target": 28488.79,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-08T13:05:00+05:30",
+    "last_checked": "2026-12-08T15:31:00+05:30",
     "fill": 26335.0,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -781,7 +781,7 @@
     "target": 534.07,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T13:05:00+05:30",
+    "last_checked": "2026-12-08T15:31:00+05:30",
     "fill": 473.07,
     "opened": "2026-12-01T09:15:00+05:30"
   },
@@ -834,7 +834,7 @@
     "target": 1768.1,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T13:05:00+05:30",
+    "last_checked": "2026-12-08T15:31:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -850,7 +850,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-08T13:05:00+05:30",
+    "last_checked": "2026-12-08T15:31:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -866,7 +866,7 @@
     "target": 595.9,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T13:05:00+05:30",
+    "last_checked": "2026-12-08T15:31:00+05:30",
     "fill": 534.88,
     "opened": "2026-12-07T09:45:00+05:30"
   },
@@ -917,9 +917,11 @@
     "stop": 694.57,
     "initial_stop": 694.57,
     "target": 818.05,
-    "status": "pending",
+    "status": "cancelled",
     "breakeven": false,
-    "last_checked": "2026-12-08T13:05:00+05:30"
+    "last_checked": "2026-12-08T15:31:00+05:30",
+    "closed": "2026-12-08",
+    "exit_reason": "entry not triggered"
   },
   {
     "id": "JYOTICNC-2026-12-08T1105",
@@ -933,7 +935,7 @@
     "target": 1364.54,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-08T13:05:00+05:30"
+    "last_checked": "2026-12-08T15:31:00+05:30"
   },
   {
     "id": "AETHER-2026-12-08T1305",
@@ -947,7 +949,7 @@
     "target": 2216.82,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-08T13:05:00+05:30"
+    "last_checked": "2026-12-08T15:31:00+05:30"
   },
   {
     "id": "STARHEALTH-2026-12-08T1305",
@@ -961,6 +963,6 @@
     "target": 695.17,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-08T13:05:00+05:30"
+    "last_checked": "2026-12-08T15:31:00+05:30"
   }
 ]
