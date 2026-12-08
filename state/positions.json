@@ -910,5 +910,19 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-07T15:31:00+05:30"
+  },
+  {
+    "id": "JYOTICNC-2026-12-08T1105",
+    "symbol": "JYOTICNC",
+    "setup": "Breakout",
+    "created": "2026-12-08",
+    "created_at": "2026-12-08T11:05:09+05:30",
+    "entry": 1224.12,
+    "stop": 1153.91,
+    "initial_stop": 1153.91,
+    "target": 1364.54,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
