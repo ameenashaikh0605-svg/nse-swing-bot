@@ -691,7 +691,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-09T11:05:00+05:30",
+    "last_checked": "2026-12-09T13:05:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -844,7 +844,7 @@
     "target": 1768.1,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-09T11:05:00+05:30",
+    "last_checked": "2026-12-09T13:05:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -860,7 +860,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-09T11:05:00+05:30",
+    "last_checked": "2026-12-09T13:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -876,7 +876,7 @@
     "target": 595.9,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-09T11:05:00+05:30",
+    "last_checked": "2026-12-09T13:05:00+05:30",
     "fill": 534.88,
     "opened": "2026-12-07T09:45:00+05:30"
   },
@@ -959,7 +959,7 @@
     "target": 2216.82,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-09T11:05:00+05:30",
+    "last_checked": "2026-12-09T13:05:00+05:30",
     "fill": 1986.78,
     "opened": "2026-12-09T09:15:00+05:30"
   },
@@ -975,7 +975,7 @@
     "target": 695.17,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-09T11:05:00+05:30",
+    "last_checked": "2026-12-09T13:05:00+05:30",
     "fill": 634.63,
     "opened": "2026-12-09T09:20:00+05:30"
   },
@@ -989,9 +989,11 @@
     "stop": 388.31,
     "initial_stop": 388.31,
     "target": 436.43,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-09T11:05:00+05:30"
+    "last_checked": "2026-12-09T13:05:00+05:30",
+    "fill": 404.35,
+    "opened": "2026-12-09T11:35:00+05:30"
   },
   {
     "id": "PWL-2026-12-09T1304",
@@ -1005,7 +1007,7 @@
     "target": 168.9,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-09T13:05:00+05:30"
   },
   {
     "id": "MAHABANK-2026-12-09T1304",
@@ -1019,6 +1021,6 @@
     "target": 117.06,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-09T13:05:00+05:30"
   }
 ]
