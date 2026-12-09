@@ -992,5 +992,33 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-09T11:05:00+05:30"
+  },
+  {
+    "id": "PWL-2026-12-09T1304",
+    "symbol": "PWL",
+    "setup": "Breakout",
+    "created": "2026-12-09",
+    "created_at": "2026-12-09T13:04:54+05:30",
+    "entry": 150.92,
+    "stop": 141.93,
+    "initial_stop": 141.93,
+    "target": 168.9,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
+  },
+  {
+    "id": "MAHABANK-2026-12-09T1304",
+    "symbol": "MAHABANK",
+    "setup": "Breakout",
+    "created": "2026-12-09",
+    "created_at": "2026-12-09T13:04:54+05:30",
+    "entry": 106.68,
+    "stop": 101.49,
+    "initial_stop": 101.49,
+    "target": 117.06,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
