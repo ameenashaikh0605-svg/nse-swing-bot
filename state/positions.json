@@ -691,7 +691,7 @@
     "target": 1401.19,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T15:31:00+05:30",
+    "last_checked": "2026-12-09T11:05:00+05:30",
     "fill": 1267.57,
     "opened": "2026-11-26T11:55:00+05:30"
   },
@@ -747,11 +747,16 @@
     "stop": 24779.59,
     "initial_stop": 24779.59,
     "target": 28488.79,
-    "status": "open",
+    "status": "closed",
     "breakeven": false,
-    "last_checked": "2026-12-08T15:31:00+05:30",
+    "last_checked": "2026-12-09T11:05:00+05:30",
     "fill": 26335.0,
-    "opened": "2026-12-02T09:15:00+05:30"
+    "opened": "2026-12-02T09:15:00+05:30",
+    "closed": "2026-12-09T09:15:00+05:30",
+    "exit": 24779.59,
+    "exit_reason": "stop loss",
+    "pnl_pct": -5.91,
+    "r_multiple": -1.0
   },
   {
     "id": "BEML-2026-11-30T1105",
@@ -779,11 +784,16 @@
     "stop": 473.07,
     "initial_stop": 442.57,
     "target": 534.07,
-    "status": "open",
+    "status": "closed",
     "breakeven": true,
-    "last_checked": "2026-12-08T15:31:00+05:30",
+    "last_checked": "2026-12-09T11:05:00+05:30",
     "fill": 473.07,
-    "opened": "2026-12-01T09:15:00+05:30"
+    "opened": "2026-12-01T09:15:00+05:30",
+    "closed": "2026-12-09T10:40:00+05:30",
+    "exit": 473.07,
+    "exit_reason": "breakeven stop",
+    "pnl_pct": 0.0,
+    "r_multiple": 0.0
   },
   {
     "id": "FORCEMOT-2026-11-30T1105",
@@ -834,7 +844,7 @@
     "target": 1768.1,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T15:31:00+05:30",
+    "last_checked": "2026-12-09T11:05:00+05:30",
     "fill": 1634.3,
     "opened": "2026-12-02T09:15:00+05:30"
   },
@@ -850,7 +860,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-08T15:31:00+05:30",
+    "last_checked": "2026-12-09T11:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -866,7 +876,7 @@
     "target": 595.9,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-08T15:31:00+05:30",
+    "last_checked": "2026-12-09T11:05:00+05:30",
     "fill": 534.88,
     "opened": "2026-12-07T09:45:00+05:30"
   },
@@ -935,7 +945,7 @@
     "target": 1364.54,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-08T15:31:00+05:30"
+    "last_checked": "2026-12-09T11:05:00+05:30"
   },
   {
     "id": "AETHER-2026-12-08T1305",
@@ -947,9 +957,11 @@
     "stop": 1871.76,
     "initial_stop": 1871.76,
     "target": 2216.82,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-08T15:31:00+05:30"
+    "last_checked": "2026-12-09T11:05:00+05:30",
+    "fill": 1986.78,
+    "opened": "2026-12-09T09:15:00+05:30"
   },
   {
     "id": "STARHEALTH-2026-12-08T1305",
@@ -961,9 +973,11 @@
     "stop": 604.36,
     "initial_stop": 604.36,
     "target": 695.17,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-08T15:31:00+05:30"
+    "last_checked": "2026-12-09T11:05:00+05:30",
+    "fill": 634.63,
+    "opened": "2026-12-09T09:20:00+05:30"
   },
   {
     "id": "ETERNAL-2026-12-09T1105",
@@ -977,6 +991,6 @@
     "target": 436.43,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-09T11:05:00+05:30"
   }
 ]
