@@ -1031,5 +1031,33 @@
     "last_checked": "2026-12-10T15:31:00+05:30",
     "fill": 106.68,
     "opened": "2026-12-10T11:10:00+05:30"
+  },
+  {
+    "id": "NH-2026-12-11T1105",
+    "symbol": "NH",
+    "setup": "Breakout",
+    "created": "2026-12-11",
+    "created_at": "2026-12-11T11:05:11+05:30",
+    "entry": 2136.33,
+    "stop": 2059.5,
+    "initial_stop": 2059.5,
+    "target": 2289.99,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
+  },
+  {
+    "id": "ZYDUSLIFE-2026-12-11T1105",
+    "symbol": "ZYDUSLIFE",
+    "setup": "Breakout",
+    "created": "2026-12-11",
+    "created_at": "2026-12-11T11:05:11+05:30",
+    "entry": 1264.76,
+    "stop": 1219.04,
+    "initial_stop": 1219.04,
+    "target": 1356.2,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
