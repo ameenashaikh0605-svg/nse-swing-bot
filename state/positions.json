@@ -847,11 +847,16 @@
     "stop": 1634.3,
     "initial_stop": 1554.83,
     "target": 1768.1,
-    "status": "open",
+    "status": "closed",
     "breakeven": true,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 1634.3,
-    "opened": "2026-12-02T09:15:00+05:30"
+    "opened": "2026-12-02T09:15:00+05:30",
+    "closed": "2026-12-11T09:15:00+05:30",
+    "exit": 1597.0,
+    "exit_reason": "breakeven stop",
+    "pnl_pct": -2.28,
+    "r_multiple": -0.47
   },
   {
     "id": "ACUTAAS-2026-12-03T1105",
@@ -865,7 +870,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -881,7 +886,7 @@
     "target": 595.9,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 534.88,
     "opened": "2026-12-07T09:45:00+05:30"
   },
@@ -966,7 +971,7 @@
     "target": 2216.82,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 1986.78,
     "opened": "2026-12-09T09:15:00+05:30"
   },
@@ -982,7 +987,7 @@
     "target": 695.17,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 634.63,
     "opened": "2026-12-09T09:20:00+05:30"
   },
@@ -998,7 +1003,7 @@
     "target": 436.43,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 404.35,
     "opened": "2026-12-09T11:35:00+05:30"
   },
@@ -1014,7 +1019,7 @@
     "target": 168.9,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-10T15:31:00+05:30"
+    "last_checked": "2026-12-11T11:05:00+05:30"
   },
   {
     "id": "MAHABANK-2026-12-09T1304",
@@ -1028,7 +1033,7 @@
     "target": 117.06,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-10T15:31:00+05:30",
+    "last_checked": "2026-12-11T11:05:00+05:30",
     "fill": 106.68,
     "opened": "2026-12-10T11:10:00+05:30"
   },
@@ -1044,7 +1049,7 @@
     "target": 2289.99,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-11T11:05:00+05:30"
   },
   {
     "id": "ZYDUSLIFE-2026-12-11T1105",
@@ -1058,6 +1063,6 @@
     "target": 1356.2,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-11T11:05:00+05:30"
   }
 ]
