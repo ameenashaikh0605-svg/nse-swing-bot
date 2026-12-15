@@ -870,7 +870,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30",
+    "last_checked": "2026-12-15T11:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -976,7 +976,7 @@
     "target": 2216.82,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30",
+    "last_checked": "2026-12-15T11:05:00+05:30",
     "fill": 1986.78,
     "opened": "2026-12-09T09:15:00+05:30"
   },
@@ -1013,7 +1013,7 @@
     "target": 436.43,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30",
+    "last_checked": "2026-12-15T11:05:00+05:30",
     "fill": 404.35,
     "opened": "2026-12-09T11:35:00+05:30"
   },
@@ -1045,7 +1045,7 @@
     "target": 117.06,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30",
+    "last_checked": "2026-12-15T11:05:00+05:30",
     "fill": 106.68,
     "opened": "2026-12-10T11:10:00+05:30"
   },
@@ -1061,7 +1061,7 @@
     "target": 2289.99,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30"
+    "last_checked": "2026-12-15T11:05:00+05:30"
   },
   {
     "id": "ZYDUSLIFE-2026-12-11T1105",
@@ -1075,7 +1075,7 @@
     "target": 1356.2,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30",
+    "last_checked": "2026-12-15T11:05:00+05:30",
     "fill": 1264.76,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1091,7 +1091,7 @@
     "target": 1233.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30",
+    "last_checked": "2026-12-15T11:05:00+05:30",
     "fill": 1153.2,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1107,7 +1107,7 @@
     "target": 144.71,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30"
+    "last_checked": "2026-12-15T11:05:00+05:30"
   },
   {
     "id": "EIHOTEL-2026-12-14T1105",
@@ -1121,7 +1121,7 @@
     "target": 434.37,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-14T15:31:00+05:30"
+    "last_checked": "2026-12-15T11:05:00+05:30"
   },
   {
     "id": "RKFORGE-2026-12-15T1105",
@@ -1135,6 +1135,6 @@
     "target": 973.91,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-15T11:05:00+05:30"
   }
 ]
