@@ -870,7 +870,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-15T15:31:00+05:30",
+    "last_checked": "2026-12-16T11:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -1018,7 +1018,7 @@
     "target": 436.43,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-15T15:31:00+05:30",
+    "last_checked": "2026-12-16T11:05:00+05:30",
     "fill": 404.35,
     "opened": "2026-12-09T11:35:00+05:30"
   },
@@ -1048,11 +1048,16 @@
     "stop": 101.49,
     "initial_stop": 101.49,
     "target": 117.06,
-    "status": "open",
+    "status": "closed",
     "breakeven": false,
-    "last_checked": "2026-12-15T15:31:00+05:30",
+    "last_checked": "2026-12-16T11:05:00+05:30",
     "fill": 106.68,
-    "opened": "2026-12-10T11:10:00+05:30"
+    "opened": "2026-12-10T11:10:00+05:30",
+    "closed": "2026-12-16T09:15:00+05:30",
+    "exit": 101.33,
+    "exit_reason": "stop loss",
+    "pnl_pct": -5.01,
+    "r_multiple": -1.03
   },
   {
     "id": "NH-2026-12-11T1105",
@@ -1082,7 +1087,7 @@
     "target": 1356.2,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-15T15:31:00+05:30",
+    "last_checked": "2026-12-16T11:05:00+05:30",
     "fill": 1264.76,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1098,7 +1103,7 @@
     "target": 1233.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-15T15:31:00+05:30",
+    "last_checked": "2026-12-16T11:05:00+05:30",
     "fill": 1153.2,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1130,7 +1135,7 @@
     "target": 434.37,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-15T15:31:00+05:30"
+    "last_checked": "2026-12-16T11:05:00+05:30"
   },
   {
     "id": "RKFORGE-2026-12-15T1105",
@@ -1160,7 +1165,7 @@
     "target": 4575.75,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-16T11:05:00+05:30"
   },
   {
     "id": "CHOICEIN-2026-12-16T1105",
@@ -1174,7 +1179,7 @@
     "target": 856.66,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-16T11:05:00+05:30"
   },
   {
     "id": "GLENMARK-2026-12-16T1105",
@@ -1188,6 +1193,6 @@
     "target": 3415.25,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-16T11:05:00+05:30"
   }
 ]
