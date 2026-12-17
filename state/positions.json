@@ -1233,5 +1233,19 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-17T11:05:00+05:30"
+  },
+  {
+    "id": "ANANDRATHI-2026-12-17T1304",
+    "symbol": "ANANDRATHI",
+    "setup": "Breakout",
+    "created": "2026-12-17",
+    "created_at": "2026-12-17T13:04:53+05:30",
+    "entry": 2508.61,
+    "stop": 2450.38,
+    "initial_stop": 2450.38,
+    "target": 2625.07,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
