@@ -870,7 +870,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-18T11:05:00+05:30",
+    "last_checked": "2026-12-18T13:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -1018,7 +1018,7 @@
     "target": 436.43,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-18T11:05:00+05:30",
+    "last_checked": "2026-12-18T13:05:00+05:30",
     "fill": 404.35,
     "opened": "2026-12-09T11:35:00+05:30"
   },
@@ -1087,7 +1087,7 @@
     "target": 1356.2,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-18T11:05:00+05:30",
+    "last_checked": "2026-12-18T13:05:00+05:30",
     "fill": 1264.76,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1103,7 +1103,7 @@
     "target": 1233.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-18T11:05:00+05:30",
+    "last_checked": "2026-12-18T13:05:00+05:30",
     "fill": 1153.2,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1188,7 +1188,7 @@
     "target": 856.66,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-18T11:05:00+05:30"
+    "last_checked": "2026-12-18T13:05:00+05:30"
   },
   {
     "id": "GLENMARK-2026-12-16T1105",
@@ -1202,7 +1202,7 @@
     "target": 3415.25,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-18T11:05:00+05:30",
+    "last_checked": "2026-12-18T13:05:00+05:30",
     "fill": 3134.83,
     "opened": "2026-12-16T12:10:00+05:30"
   },
@@ -1216,9 +1216,11 @@
     "stop": 845.53,
     "initial_stop": 845.53,
     "target": 966.58,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-18T11:05:00+05:30"
+    "last_checked": "2026-12-18T13:05:00+05:30",
+    "fill": 885.88,
+    "opened": "2026-12-18T12:45:00+05:30"
   },
   {
     "id": "ATHERENERG-2026-12-17T1105",
@@ -1232,7 +1234,7 @@
     "target": 2312.81,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-18T11:05:00+05:30",
+    "last_checked": "2026-12-18T13:05:00+05:30",
     "fill": 2112.01,
     "opened": "2026-12-17T11:50:00+05:30"
   },
@@ -1269,6 +1271,6 @@
     "target": 4659.18,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-18T13:05:00+05:30"
   }
 ]
