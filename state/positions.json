@@ -870,7 +870,7 @@
     "target": 4674.71,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 4237.03,
     "opened": "2026-12-04T10:10:00+05:30"
   },
@@ -1018,7 +1018,7 @@
     "target": 436.43,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 404.35,
     "opened": "2026-12-09T11:35:00+05:30"
   },
@@ -1087,7 +1087,7 @@
     "target": 1356.2,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 1264.76,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1103,7 +1103,7 @@
     "target": 1233.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 1153.2,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1151,7 +1151,7 @@
     "target": 973.91,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 887.79,
     "opened": "2026-12-15T11:10:00+05:30"
   },
@@ -1188,7 +1188,7 @@
     "target": 856.66,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30"
+    "last_checked": "2026-12-18T11:05:00+05:30"
   },
   {
     "id": "GLENMARK-2026-12-16T1105",
@@ -1202,7 +1202,7 @@
     "target": 3415.25,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 3134.83,
     "opened": "2026-12-16T12:10:00+05:30"
   },
@@ -1218,7 +1218,7 @@
     "target": 966.58,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30"
+    "last_checked": "2026-12-18T11:05:00+05:30"
   },
   {
     "id": "ATHERENERG-2026-12-17T1105",
@@ -1227,12 +1227,12 @@
     "created": "2026-12-17",
     "created_at": "2026-12-17T11:05:16+05:30",
     "entry": 2112.01,
-    "stop": 2011.61,
+    "stop": 2112.01,
     "initial_stop": 2011.61,
     "target": 2312.81,
     "status": "open",
-    "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30",
+    "breakeven": true,
+    "last_checked": "2026-12-18T11:05:00+05:30",
     "fill": 2112.01,
     "opened": "2026-12-17T11:50:00+05:30"
   },
@@ -1243,11 +1243,18 @@
     "created": "2026-12-17",
     "created_at": "2026-12-17T13:04:53+05:30",
     "entry": 2508.61,
-    "stop": 2450.38,
+    "stop": 2509.5,
     "initial_stop": 2450.38,
     "target": 2625.07,
-    "status": "pending",
-    "breakeven": false,
-    "last_checked": "2026-12-17T15:31:00+05:30"
+    "status": "closed",
+    "breakeven": true,
+    "last_checked": "2026-12-18T11:05:00+05:30",
+    "fill": 2509.5,
+    "opened": "2026-12-18T09:15:00+05:30",
+    "closed": "2026-12-18T09:45:00+05:30",
+    "exit": 2509.5,
+    "exit_reason": "breakeven stop",
+    "pnl_pct": 0.0,
+    "r_multiple": 0.0
   }
 ]
