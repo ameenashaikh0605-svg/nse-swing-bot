@@ -1256,5 +1256,19 @@
     "exit_reason": "breakeven stop",
     "pnl_pct": 0.0,
     "r_multiple": 0.0
+  },
+  {
+    "id": "BSE-2026-12-18T1305",
+    "symbol": "BSE",
+    "setup": "Breakout",
+    "created": "2026-12-18",
+    "created_at": "2026-12-18T13:05:16+05:30",
+    "entry": 4268.06,
+    "stop": 4072.5,
+    "initial_stop": 4072.5,
+    "target": 4659.18,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
