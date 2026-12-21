@@ -1279,5 +1279,33 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-18T15:31:00+05:30"
+  },
+  {
+    "id": "ACUTAAS-2026-12-21T1105",
+    "symbol": "ACUTAAS",
+    "setup": "Breakout",
+    "created": "2026-12-21",
+    "created_at": "2026-12-21T11:05:12+05:30",
+    "entry": 4398.39,
+    "stop": 4196.75,
+    "initial_stop": 4196.75,
+    "target": 4801.67,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
+  },
+  {
+    "id": "DATAPATTNS-2026-12-21T1105",
+    "symbol": "DATAPATTNS",
+    "setup": "Breakout",
+    "created": "2026-12-21",
+    "created_at": "2026-12-21T11:05:12+05:30",
+    "entry": 5298.79,
+    "stop": 4995.45,
+    "initial_stop": 4995.45,
+    "target": 5905.47,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
