@@ -28,7 +28,21 @@ A third run at 16:00 IST posts a summary of open positions and closed-trade resu
 
 All thresholds are in `swing/config.py`.
 
-## Setup
+## Run it on your laptop (recommended)
+
+GitHub Actions is meant for building and testing code, not for running a bot every 15 minutes, and frequent
+scheduled runs that commit state can get an account restricted. So the bot runs on a Windows laptop instead:
+
+1. Put this folder next to `signals-v2` (for example `C:\Users\Acer\Downloads\nse-swing-bot`).
+2. Double-click `SETUP-SWING-BOT.bat` once: installs the Python packages, asks for the Telegram bot token and
+   chat id (saved encrypted on the laptop, never in the repo) and sends a test message.
+3. Double-click `START-SWING-BOT.bat` and leave the window open. It runs the tracker every 15 minutes from 09:15
+   to 15:45 IST and the screener at 11:00, 13:00 and 16:00 on weekdays.
+
+The first start copies the latest `state/` files from GitHub so open positions carry on; after that the state
+lives only on the laptop. The GitHub workflows stay in the repo but are disabled.
+
+## Setup (GitHub Actions, old way)
 
 1. **Create a Telegram bot.** In Telegram, message [@BotFather](https://t.me/BotFather), send `/newbot`, and copy the token it gives you.
 2. **Get your chat ID.** Send any message to your new bot, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` in a browser and copy the number under `"chat":{"id": ...}`.
