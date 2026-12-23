@@ -1021,11 +1021,16 @@
     "stop": 388.31,
     "initial_stop": 388.31,
     "target": 436.43,
-    "status": "open",
+    "status": "closed",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 404.35,
-    "opened": "2026-12-09T11:35:00+05:30"
+    "opened": "2026-12-09T11:35:00+05:30",
+    "closed": "2026-12-23T00:00:00",
+    "exit": 410.5,
+    "exit_reason": "time exit",
+    "pnl_pct": 1.52,
+    "r_multiple": 0.38
   },
   {
     "id": "PWL-2026-12-09T1304",
@@ -1092,7 +1097,7 @@
     "target": 1356.2,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 1264.76,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1108,7 +1113,7 @@
     "target": 1233.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 1153.2,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1156,7 +1161,7 @@
     "target": 973.91,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 887.79,
     "opened": "2026-12-15T11:10:00+05:30"
   },
@@ -1209,7 +1214,7 @@
     "target": 3415.25,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 3134.83,
     "opened": "2026-12-16T12:10:00+05:30"
   },
@@ -1288,7 +1293,7 @@
     "target": 4659.18,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 4341.0,
     "opened": "2026-12-21T09:15:00+05:30"
   },
@@ -1304,7 +1309,7 @@
     "target": 4801.67,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 4398.39,
     "opened": "2026-12-22T10:20:00+05:30"
   },
@@ -1320,7 +1325,7 @@
     "target": 5905.47,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30",
+    "last_checked": "2026-12-23T15:31:00+05:30",
     "fill": 5298.79,
     "opened": "2026-12-22T10:30:00+05:30"
   },
@@ -1334,9 +1339,11 @@
     "stop": 1997.82,
     "initial_stop": 1997.82,
     "target": 2325.66,
-    "status": "pending",
+    "status": "cancelled",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30"
+    "last_checked": "2026-12-23T15:31:00+05:30",
+    "closed": "2026-12-23",
+    "exit_reason": "entry not triggered"
   },
   {
     "id": "COHANCE-2026-12-23T1105",
@@ -1350,6 +1357,6 @@
     "target": 693.59,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-23T13:05:00+05:30"
+    "last_checked": "2026-12-23T15:31:00+05:30"
   }
 ]
