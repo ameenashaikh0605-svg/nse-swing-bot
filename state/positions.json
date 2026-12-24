@@ -1097,7 +1097,7 @@
     "target": 1356.2,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-24T11:05:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 1264.76,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1113,7 +1113,7 @@
     "target": 1233.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-24T11:05:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 1153.2,
     "opened": "2026-12-14T09:15:00+05:30"
   },
@@ -1214,7 +1214,7 @@
     "target": 3415.25,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-24T11:05:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 3134.83,
     "opened": "2026-12-16T12:10:00+05:30"
   },
@@ -1293,7 +1293,7 @@
     "target": 4659.18,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-23T15:31:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 4341.0,
     "opened": "2026-12-21T09:15:00+05:30"
   },
@@ -1309,7 +1309,7 @@
     "target": 4801.67,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-24T11:05:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 4398.39,
     "opened": "2026-12-22T10:20:00+05:30"
   },
@@ -1325,7 +1325,7 @@
     "target": 5905.47,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-24T11:05:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 5298.79,
     "opened": "2026-12-22T10:30:00+05:30"
   },
@@ -1357,7 +1357,7 @@
     "target": 693.59,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-24T11:05:00+05:30",
+    "last_checked": "2026-12-24T13:05:00+05:30",
     "fill": 618.2,
     "opened": "2026-12-24T09:15:00+05:30"
   },
@@ -1371,9 +1371,11 @@
     "stop": 3264.93,
     "initial_stop": 3264.93,
     "target": 3666.84,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-24T11:05:00+05:30"
+    "last_checked": "2026-12-24T13:05:00+05:30",
+    "fill": 3398.9,
+    "opened": "2026-12-24T11:25:00+05:30"
   },
   {
     "id": "ENGINERSIN-2026-12-24T1105",
@@ -1385,8 +1387,10 @@
     "stop": 322.8,
     "initial_stop": 322.8,
     "target": 380.52,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-24T11:05:00+05:30"
+    "last_checked": "2026-12-24T13:05:00+05:30",
+    "fill": 342.04,
+    "opened": "2026-12-24T11:10:00+05:30"
   }
 ]
