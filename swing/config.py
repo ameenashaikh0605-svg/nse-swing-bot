@@ -10,8 +10,10 @@ MIN_AVG_TRADED_VALUE = 10e7  # ₹10 crore
 MIN_PRICE = 50
 
 # How many picks to post each day, and how many can be open at once.
+# The bot's open positions are tracked on paper, not real trades, so by default they
+# don't block new picks (0 = no limit). Set a number to cap open paper positions again.
 MAX_PICKS_PER_DAY = 5
-MAX_OPEN_POSITIONS = 10
+MAX_OPEN_POSITIONS = 0
 
 # Risk model.
 ATR_STOP_MULT = 1.5        # stop = entry - 1.5 x ATR(14), or below the 10-day swing low if tighter

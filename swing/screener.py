@@ -197,10 +197,9 @@ def run(force: bool = False) -> None:
 
     picked_today = [p for p in positions if p.get("created_at", "").startswith(today)]
     skip = {p["symbol"] for p in state.active(positions)} | {p["symbol"] for p in picked_today}
-    slots = min(
-        config.MAX_OPEN_POSITIONS - len(state.active(positions)),
-        config.MAX_PICKS_PER_DAY - len(picked_today),
-    )
+    slots = config.MAX_PICKS_PER_DAY - len(picked_today)
+    if config.MAX_OPEN_POSITIONS > 0:
+        slots = min(slots, config.MAX_OPEN_POSITIONS - len(state.active(positions)))
     if slots <= 0:
         print("No free slots; skipping scan")
         return
