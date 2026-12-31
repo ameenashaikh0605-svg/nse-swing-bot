@@ -1229,7 +1229,7 @@
     "target": 3415.25,
     "status": "open",
     "breakeven": true,
-    "last_checked": "2026-12-31T11:05:00+05:30",
+    "last_checked": "2026-12-31T13:05:00+05:30",
     "fill": 3134.83,
     "opened": "2026-12-16T12:10:00+05:30"
   },
@@ -1387,7 +1387,7 @@
     "target": 693.59,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30",
+    "last_checked": "2026-12-31T13:05:00+05:30",
     "fill": 618.2,
     "opened": "2026-12-24T09:15:00+05:30"
   },
@@ -1403,7 +1403,7 @@
     "target": 3666.84,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30",
+    "last_checked": "2026-12-31T13:05:00+05:30",
     "fill": 3398.9,
     "opened": "2026-12-24T11:25:00+05:30"
   },
@@ -1419,7 +1419,7 @@
     "target": 380.52,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30",
+    "last_checked": "2026-12-31T13:05:00+05:30",
     "fill": 342.04,
     "opened": "2026-12-24T11:10:00+05:30"
   },
@@ -1433,11 +1433,16 @@
     "stop": 12848.99,
     "initial_stop": 12848.99,
     "target": 14181.86,
-    "status": "open",
+    "status": "closed",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30",
+    "last_checked": "2026-12-31T13:05:00+05:30",
     "fill": 13293.28,
-    "opened": "2026-12-30T09:25:00+05:30"
+    "opened": "2026-12-30T09:25:00+05:30",
+    "closed": "2026-12-31T11:30:00+05:30",
+    "exit": 12848.99,
+    "exit_reason": "stop loss",
+    "pnl_pct": -3.34,
+    "r_multiple": -1.0
   },
   {
     "id": "AETHER-2026-12-30T1104",
@@ -1470,9 +1475,11 @@
     "stop": 13485.22,
     "initial_stop": 13485.22,
     "target": 15522.01,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-30T15:31:00+05:30"
+    "last_checked": "2026-12-31T13:05:00+05:30",
+    "fill": 14190.0,
+    "opened": "2026-12-31T09:15:00+05:30"
   },
   {
     "id": "ENDURANCE-2026-12-30T1104",
@@ -1486,7 +1493,7 @@
     "target": 3446.44,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30"
+    "last_checked": "2026-12-31T13:05:00+05:30"
   },
   {
     "id": "CPPLUS-2026-12-30T1104",
@@ -1500,7 +1507,7 @@
     "target": 4961.7,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30",
+    "last_checked": "2026-12-31T13:05:00+05:30",
     "fill": 4499.5,
     "opened": "2026-12-30T11:55:00+05:30"
   },
@@ -1516,7 +1523,7 @@
     "target": 1480.96,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30"
+    "last_checked": "2026-12-31T13:05:00+05:30"
   },
   {
     "id": "SOLARINDS-2026-12-31T1105",
@@ -1530,7 +1537,7 @@
     "target": 21871.39,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30"
+    "last_checked": "2026-12-31T13:05:00+05:30"
   },
   {
     "id": "ABBOTINDIA-2026-12-31T1105",
@@ -1544,7 +1551,7 @@
     "target": 29327.47,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30"
+    "last_checked": "2026-12-31T13:05:00+05:30"
   },
   {
     "id": "KIMS-2026-12-31T1105",
@@ -1558,7 +1565,7 @@
     "target": 843.14,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T11:05:00+05:30"
+    "last_checked": "2026-12-31T13:05:00+05:30"
   },
   {
     "id": "NH-2026-12-31T1305",
@@ -1572,7 +1579,7 @@
     "target": 2196.09,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-31T13:05:00+05:30"
   },
   {
     "id": "VIJAYA-2026-12-31T1305",
@@ -1586,6 +1593,6 @@
     "target": 1757.66,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2026-12-31T13:05:00+05:30"
   }
 ]
