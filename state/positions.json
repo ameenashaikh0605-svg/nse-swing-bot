@@ -1507,5 +1507,47 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-30T15:31:00+05:30"
+  },
+  {
+    "id": "SOLARINDS-2026-12-31T1105",
+    "symbol": "SOLARINDS",
+    "setup": "Pullback",
+    "created": "2026-12-31",
+    "created_at": "2026-12-31T11:05:00+05:30",
+    "entry": 20310.29,
+    "stop": 19529.74,
+    "initial_stop": 19529.74,
+    "target": 21871.39,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
+  },
+  {
+    "id": "ABBOTINDIA-2026-12-31T1105",
+    "symbol": "ABBOTINDIA",
+    "setup": "Pullback",
+    "created": "2026-12-31",
+    "created_at": "2026-12-31T11:05:00+05:30",
+    "entry": 27522.49,
+    "stop": 26620.0,
+    "initial_stop": 26620.0,
+    "target": 29327.47,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
+  },
+  {
+    "id": "KIMS-2026-12-31T1105",
+    "symbol": "KIMS",
+    "setup": "Pullback",
+    "created": "2026-12-31",
+    "created_at": "2026-12-31T11:05:00+05:30",
+    "entry": 778.78,
+    "stop": 746.6,
+    "initial_stop": 746.6,
+    "target": 843.14,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
