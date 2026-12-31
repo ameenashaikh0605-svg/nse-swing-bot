@@ -1559,5 +1559,33 @@
     "status": "pending",
     "breakeven": false,
     "last_checked": "2026-12-31T11:05:00+05:30"
+  },
+  {
+    "id": "NH-2026-12-31T1305",
+    "symbol": "NH",
+    "setup": "Pullback",
+    "created": "2026-12-31",
+    "created_at": "2026-12-31T13:05:16+05:30",
+    "entry": 2008.31,
+    "stop": 1914.42,
+    "initial_stop": 1914.42,
+    "target": 2196.09,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
+  },
+  {
+    "id": "VIJAYA-2026-12-31T1305",
+    "symbol": "VIJAYA",
+    "setup": "Pullback",
+    "created": "2026-12-31",
+    "created_at": "2026-12-31T13:05:16+05:30",
+    "entry": 1598.8,
+    "stop": 1519.37,
+    "initial_stop": 1519.37,
+    "target": 1757.66,
+    "status": "pending",
+    "breakeven": false,
+    "last_checked": null
   }
 ]
