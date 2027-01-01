@@ -1392,7 +1392,7 @@
     "target": 693.59,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30",
+    "last_checked": "2027-01-01T11:05:00+05:30",
     "fill": 618.2,
     "opened": "2026-12-24T09:15:00+05:30"
   },
@@ -1408,7 +1408,7 @@
     "target": 3666.84,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30",
+    "last_checked": "2027-01-01T11:05:00+05:30",
     "fill": 3398.9,
     "opened": "2026-12-24T11:25:00+05:30"
   },
@@ -1424,7 +1424,7 @@
     "target": 380.52,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30",
+    "last_checked": "2027-01-01T11:05:00+05:30",
     "fill": 342.04,
     "opened": "2026-12-24T11:10:00+05:30"
   },
@@ -1482,7 +1482,7 @@
     "target": 15522.01,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30",
+    "last_checked": "2027-01-01T11:05:00+05:30",
     "fill": 14190.0,
     "opened": "2026-12-31T09:15:00+05:30"
   },
@@ -1496,9 +1496,11 @@
     "stop": 2986.54,
     "initial_stop": 2986.54,
     "target": 3446.44,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30",
+    "fill": 3139.84,
+    "opened": "2027-01-01T09:15:00+05:30"
   },
   {
     "id": "CPPLUS-2026-12-30T1104",
@@ -1512,7 +1514,7 @@
     "target": 4961.7,
     "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30",
+    "last_checked": "2027-01-01T11:05:00+05:30",
     "fill": 4499.5,
     "opened": "2026-12-30T11:55:00+05:30"
   },
@@ -1526,9 +1528,11 @@
     "stop": 1299.91,
     "initial_stop": 1299.91,
     "target": 1480.96,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30",
+    "fill": 1360.26,
+    "opened": "2027-01-01T10:00:00+05:30"
   },
   {
     "id": "SOLARINDS-2026-12-31T1105",
@@ -1542,7 +1546,7 @@
     "target": 21871.39,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30"
   },
   {
     "id": "ABBOTINDIA-2026-12-31T1105",
@@ -1554,9 +1558,11 @@
     "stop": 26620.0,
     "initial_stop": 26620.0,
     "target": 29327.47,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30",
+    "fill": 27522.49,
+    "opened": "2027-01-01T09:45:00+05:30"
   },
   {
     "id": "KIMS-2026-12-31T1105",
@@ -1568,9 +1574,11 @@
     "stop": 746.6,
     "initial_stop": 746.6,
     "target": 843.14,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30",
+    "fill": 781.65,
+    "opened": "2027-01-01T09:15:00+05:30"
   },
   {
     "id": "NH-2026-12-31T1305",
@@ -1584,7 +1592,7 @@
     "target": 2196.09,
     "status": "pending",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30"
   },
   {
     "id": "VIJAYA-2026-12-31T1305",
@@ -1596,9 +1604,11 @@
     "stop": 1519.37,
     "initial_stop": 1519.37,
     "target": 1757.66,
-    "status": "pending",
+    "status": "open",
     "breakeven": false,
-    "last_checked": "2026-12-31T15:31:00+05:30"
+    "last_checked": "2027-01-01T11:05:00+05:30",
+    "fill": 1598.8,
+    "opened": "2027-01-01T09:15:00+05:30"
   },
   {
     "id": "MEESHO-2027-01-01T1105",
@@ -1612,7 +1622,7 @@
     "target": 325.03,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2027-01-01T11:05:00+05:30"
   },
   {
     "id": "IGIL-2027-01-01T1105",
@@ -1626,7 +1636,7 @@
     "target": 521.06,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2027-01-01T11:05:00+05:30"
   },
   {
     "id": "EICHERMOT-2027-01-01T1105",
@@ -1640,7 +1650,7 @@
     "target": 9064.74,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2027-01-01T11:05:00+05:30"
   },
   {
     "id": "ANGELONE-2027-01-01T1105",
@@ -1654,7 +1664,7 @@
     "target": 436.75,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2027-01-01T11:05:00+05:30"
   },
   {
     "id": "MCX-2027-01-01T1105",
@@ -1668,6 +1678,6 @@
     "target": 4470.42,
     "status": "pending",
     "breakeven": false,
-    "last_checked": null
+    "last_checked": "2027-01-01T11:05:00+05:30"
   }
 ]
